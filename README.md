@@ -27,6 +27,16 @@
 
 ## تحميل التطبيق وتثبيته
 
+### تنزيل مباشر
+
+[اضغط هنا لتنزيل ملف APK مباشرة](https://github.com/Pecoden/On-Way/raw/refs/heads/main/fi_elsaka.apk)
+
+يمكن مسح رمز QR التالي لتنزيل التطبيق مباشرة:
+
+[![QR لتنزيل تطبيق في السِكّة](assets/download_qr.png)](https://github.com/Pecoden/On-Way/raw/refs/heads/main/fi_elsaka.apk)
+
+### خطوات التثبيت
+
 1. افتح قسم **Releases** في GitHub.
 2. نزّل أحدث ملف APK.
 3. افتح الملف على جهاز Android.
